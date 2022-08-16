@@ -13,6 +13,7 @@
 // limitations under the License.
 
 //go:generate sh -c "../../vendor/github.com/gardener/gardener/hack/generate-controller-registration.sh provider-gcp . $(cat ../../VERSION) ../../example/controller-registration.yaml BackupBucket:gcp BackupEntry:gcp Bastion:gcp ControlPlane:gcp DNSRecord:google-clouddns Infrastructure:gcp Worker:gcp"
+//go:generate cp ../../example/controller-registration.yaml ../../example/provider-gcp/base/controller-registration.yaml
 
 // Package chart enables go:generate support for generating the correct controller registration.
 package chart

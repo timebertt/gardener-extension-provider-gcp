@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: garden-gcp
+  labels:
+    gardener.cloud/role: project
+    project.gardener.cloud/name: gcp
+---
+apiVersion: core.gardener.cloud/v1beta1
+kind: Project
+metadata:
+  name: gcp
+spec:
+  namespace: garden-gcp
+  tolerations:
+    whitelist:
+    - key: test.gardener.cloud/test-run
